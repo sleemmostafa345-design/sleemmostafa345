@@ -1,0 +1,5 @@
+{
+  "name": "Gemini AI Chat",
+  "description": "A sleek and responsive AI chat application powered by the Gemini API. Enter your own API key to start a conversation in a beautiful, dark-themed interface with real-time streaming responses.",
+  "requestFramePermissions": []
+}
